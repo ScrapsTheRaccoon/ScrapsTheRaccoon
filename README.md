@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**ScrapsTheRaccoon/ScrapsTheRaccoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Scraps, an aspiring gameplay programmer based in the Caribbean.
 
-Here are some ideas to get you started:
+I design and build whatever weird mechanic, system, or game idea gets stuck in my head
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I mainly use Unity and C#, but lately I've been experimenting with Godot.
+
+My favourite project is **[Splitshift Protocol](https://github.com/ScrapsTheRaccoon/Splitshift-Protocol)** — a 2D puzzle platformer built around split/merge mechanics.
+
+Fun Facts:
+- Major audiophile
+- Super into anime (SK8 the Infinity is a favourite)
+- I have an unhealthy attachment to the number 7
